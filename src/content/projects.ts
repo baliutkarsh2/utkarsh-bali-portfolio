@@ -165,14 +165,14 @@ export const projects: Project[] = [
     status: "research",
     featured: true,
     metric: "NeurIPS 2026",
-    metricLabel: "workshop submission, under review",
+    metricLabel: "accepted, GenAI4Health workshop",
     role: "Software Engineer, AI Research",
     org: "Purdue University",
     highlight: "Traceable from record to prediction",
     problem:
       "A prediction score tells you what may happen to a patient. It rarely tells you why, in terms anyone can check.",
     story:
-      "CLIP-H is Clinical Latent Interpretation and Prediction via Hypotheses, with Purdue and Harvard Business School faculty. It is under review at a NeurIPS 2026 workshop, so it is described here only at the level the title and abstract already state.",
+      "CLIP-H is Clinical Latent Interpretation and Prediction via Hypotheses, work with Purdue and Harvard Business School faculty.",
     built:
       "The prediction and its justification are the same object, so a clinician can disagree with one named hypothesis instead of with the number.",
     architecture: [
@@ -181,7 +181,8 @@ export const projects: Project[] = [
       "Predict from what survives.",
     ],
     stack: ["Python", "PyTorch", "MIMIC-IV", "LLMs"],
-    impact: "Results are held back until the review is finished.",
+    impact:
+      "Peer-reviewed and accepted at GenAI4Health, the NeurIPS 2026 workshop on generative AI for health, in Sydney this December.",
     // Written in a Purdue research group's codebase, so there is nothing of
     // mine to publish. The repo this used to link was not the work.
     confidential: "lab",
