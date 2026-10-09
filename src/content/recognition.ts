@@ -11,9 +11,8 @@ export const achievements: Achievement[] = [
   {
     label: "Accepted at NeurIPS 2026, the GenAI4Health workshop",
     detail:
-      "CLIP-H, with Purdue and Harvard Business School faculty. In Sydney this December.",
+      "Peer-reviewed, with Purdue and Harvard Business School faculty. In Sydney this December.",
     year: "2026",
-    href: "/projects/clip-h",
   },
   {
     label: "Mary-Ann Neel Computer Science Scholar",

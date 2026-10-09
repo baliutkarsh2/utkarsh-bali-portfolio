@@ -17,7 +17,7 @@ strip is therefore a measurement printed in the site's own ink, and a project
 added to projects.ts changes the plate the next time this is run.
 
 ── What the data actually says ────────────────────────────────────────────
-The eight sortDates span **seven** quarters, Q4 2024 to Q2 2026 -- not the ten
+The seven sortDates span seven quarters, Q4 2024 to Q2 2026 -- not the ten
 the plan's note assumed, and not the six that "Q4 2024 to Q1 2026" describes.
 The quarters are read off the dates rather than written down, so the plate
 cannot be wrong about them:
@@ -27,7 +27,7 @@ cannot be wrong about them:
     Q2 2025  1   Clinical AI Assistant
     Q3 2025  1   LLM Multi-Agent QA
     Q4 2025  2   App Crawler, QualGent AI Assistant
-    Q1 2026  2   CLIP-H, Checkpoint
+    Q1 2026  1   Checkpoint
     Q2 2026  1   Recurly Agent Platform
 
 The empty quarter is the reason this is worth printing. A bar chart draws

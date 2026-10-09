@@ -9,7 +9,7 @@ import { orderedProjects, statusLabel, type Project } from "@/content";
 import { openGraphBase } from "@/lib/seo";
 
 const description =
-  "Eight projects, 2024 to 2026: agent infrastructure, developer tools, consumer AI and research, each with a write-up.";
+  "Seven projects, 2024 to 2026: agent infrastructure, developer tools, consumer AI and research, each with a write-up.";
 
 export const metadata: Metadata = {
   title: "Work",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 };
 
 /**
- * The Work index: eight rows, newest first, grouped by year.
+ * The Work index: seven rows, newest first, grouped by year.
  *
  * Each row answers the three questions a reader brings to an index, in the
  * order they bring them: what is it (the name and one sentence), did it work
@@ -73,12 +73,12 @@ export default function ProjectsPage() {
             <Typeset>Work</Typeset>
           </h1>
           <p className="page-mast-lede text-lede text-ink-2">
-            Five on agents, two in research, one with 3,000+ users. Each one
+            Five on agents, one in research, one with 3,000+ users. Each one
             has a write-up: the problem, what I built, and what came of it.
           </p>
         </div>
 
-        {/* The contents, beside the masthead at 64rem and up: all eight
+        {/* The contents, beside the masthead at 64rem and up: all seven
             names on the first screen, by year, each a link to its write-up.
             The rows below are tall, and at 1440 only two of them are above
             the fold; this is where a reader who came for one project finds

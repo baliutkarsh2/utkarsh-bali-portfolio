@@ -23,7 +23,7 @@ export const story: readonly string[] = [
   "Worked for a San Francisco-based YC startup, QualGent (YC X25), reporting to the CTO, and built agent infrastructure into production for the first time.",
   "Co-founded Checkpoint to build agent testing infrastructure. YC told us we were in the top 10% of Summer 2026 applicants, then didn’t interview us. It’s live in private beta.",
   "Spent this summer at Recurly, building the thing that automates the company’s Product Development Lifecycle (PDLC). It turns a product requirement into shipped production software. Also, built a Sales outbound automation tool to assist SDRs.",
-  "Spent the last few months on CLIP-H, a framework that helps generate trustworthy clinical hypotheses. It got into a NeurIPS 2026 workshop, with Purdue and Harvard Business School faculty, and it goes to Sydney in December.",
+  "Spent the last few months on an AI research paper with Purdue and Harvard Business School faculty. It got into a NeurIPS 2026 workshop, and it goes to Sydney in December.",
   "TA’d AI courses twice and ran weekly ML workshops for a few hundred students along the way.",
   "Finishing at Purdue in December.",
 ];

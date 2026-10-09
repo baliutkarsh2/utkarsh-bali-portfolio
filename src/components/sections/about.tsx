@@ -65,9 +65,9 @@ export function About() {
           first time, working for QualGent (YC X25), a San Francisco
           startup. Since my second year at Purdue I&rsquo;ve also done AI
           research, most recently
-          CLIP-H, which was accepted at a NeurIPS 2026 workshop with
-          Purdue and Harvard Business School faculty. I finish CS and AI at
-          Purdue in December.
+          a paper accepted at a NeurIPS 2026 workshop, with Purdue and
+          Harvard Business School faculty. I finish CS and AI at Purdue in
+          December.
         </p>
       </div>
 

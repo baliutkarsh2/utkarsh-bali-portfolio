@@ -60,7 +60,7 @@ PITCH = 1.3
 #: read as static. Where a drawing's secondary rules are a mesh (CLIP-H's
 #: paths through the five features), they are set as fine solid hairlines.
 HAIRLINE = 0.28
-MESH = {"device-clip-h"}
+MESH = set()
 
 
 def recurly_spine(ops: list[tuple]) -> list[tuple]:

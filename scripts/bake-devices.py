@@ -475,7 +475,6 @@ DEVICES = [
     ("deviceCheckpoint", "device-checkpoint", checkpoint, "Checkpoint"),
     ("deviceCrawler", "device-crawler", crawler, "App Crawler"),
     ("deviceQualgent", "device-qualgent", qualgent, "QualGent AI Assistant"),
-    ("deviceClipH", "device-clip-h", cliph, "CLIP-H"),
     ("deviceClinical", "device-clinical", clinical, "Clinical AI Assistant"),
     ("deviceQa", "device-qa", qa, "LLM Multi-Agent QA System"),
     ("deviceWallex", "device-wallex", wallex, "WalleX"),

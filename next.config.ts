@@ -83,7 +83,14 @@ const nextConfig: NextConfig = {
    * one.
    */
   async redirects() {
-    return [{ source: "/experience", destination: "/about#experience", permanent: true }];
+    return [
+      { source: "/experience", destination: "/about#experience", permanent: true },
+      // The research case study is gone: the paper is going to venues whose
+      // anonymity rules are strict, and a page describing the method under
+      // his name is exactly what those rules are about. The acceptance
+      // survives on /about.
+      { source: "/projects/clip-h", destination: "/about#recognition", permanent: true },
+    ];
   },
   // Same-document view transitions, Baseline since Oct 2025 (Chrome/Edge 111,
   // Firefox 144, Safari 18). Verified not to require React's experimental

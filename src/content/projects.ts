@@ -155,40 +155,6 @@ export const projects: Project[] = [
     confidential: "company",
   },
   {
-    slug: "clip-h",
-    name: "CLIP-H",
-    eyebrow: "Interpretability research",
-    tagline:
-      "A clinical prediction that arrives with its reasoning attached, as named hypotheses a clinician can read and argue with.",
-    year: "2026",
-    sortDate: "2026-01-01",
-    status: "research",
-    featured: true,
-    metric: "NeurIPS 2026",
-    metricLabel: "accepted, GenAI4Health workshop",
-    role: "Software Engineer, AI Research",
-    org: "Purdue University",
-    highlight: "Traceable from record to prediction",
-    problem:
-      "A prediction score tells you what may happen to a patient. It rarely tells you why, in terms anyone can check.",
-    story:
-      "CLIP-H is Clinical Latent Interpretation and Prediction via Hypotheses, work with Purdue and Harvard Business School faculty.",
-    built:
-      "The prediction and its justification are the same object, so a clinician can disagree with one named hypothesis instead of with the number.",
-    architecture: [
-      "Find candidate concepts in the patient data.",
-      "State each in plain language and drop the ones that fail checking.",
-      "Predict from what survives.",
-    ],
-    stack: ["Python", "PyTorch", "MIMIC-IV", "LLMs"],
-    impact:
-      "Peer-reviewed and accepted at GenAI4Health, the NeurIPS 2026 workshop on generative AI for health, in Sydney this December.",
-    // Written in a Purdue research group's codebase, so there is nothing of
-    // mine to publish. The repo this used to link was not the work.
-    confidential: "lab",
-    links: [],
-  },
-  {
     slug: "multi-agent-qa",
     name: "LLM Multi-Agent QA System",
     eyebrow: "Agent QA",

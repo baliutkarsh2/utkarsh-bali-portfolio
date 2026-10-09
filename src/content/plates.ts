@@ -101,23 +101,6 @@ const DEVICES: PlateSpec[] = [
     still: "/portrait/device-checkpoint@2x.webp",
   },
   {
-    id: "device-clip-h",
-    field: "deviceClipH",
-    project: "clip-h",
-    title: "CLIP-H",
-    subject: "A handful of named concepts standing in for a whole record",
-    alt:
-      "An engraved diagram of a compression: a dense rank of units, a wider rank of " +
-      "mostly empty sockets with only five lit, and a dense rank out. Every path on the " +
-      "diagram runs through one of the five.",
-    w: 48,
-    h: 60,
-    count: 856,
-    box: [24, 30],
-    density: 2,
-    still: "/portrait/device-clip-h@2x.webp",
-  },
-  {
     id: "device-crawler",
     field: "deviceCrawler",
     project: "autonomous-app-crawler",
@@ -213,10 +196,10 @@ const OTHERS: PlateSpec[] = [
     alt:
       "A register strip: seven quarters from the last months of 2024 to the middle of 2026, " +
       "each band carrying ink in proportion to the number of projects begun in it. The " +
-      "first quarter of 2025 is bare paper, a hole in the rule.",
+      "first quarter of 2025 and the first of 2026 are bare paper, two holes in the rule.",
     w: 240,
     h: 8,
-    count: 1640,
+    count: 1360,
     box: [120, 4],
     density: 2,
     still: "/portrait/rule-quarters@2x.webp",

@@ -46,7 +46,7 @@ export const experiences: Experience[] = [
     summary:
       "Applied ML research where interpretability, privacy and whether a clinician would trust the answer matter as much as accuracy.",
     bullets: [
-      "CLIP-H, on interpretable clinical prediction, with Purdue and Harvard Business School faculty. Accepted at GenAI4Health, a NeurIPS 2026 workshop, in Sydney this December.",
+      "A paper with Purdue and Harvard Business School faculty, accepted at GenAI4Health, a NeurIPS 2026 workshop, in Sydney this December.",
       "A clinical assistant nurses tested across Indiana hospitals. About 40% less documentation time, and it runs on the hospital’s own hardware.",
       "Presented at the Purdue Spring Research Conference.",
     ],

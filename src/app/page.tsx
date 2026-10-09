@@ -9,7 +9,7 @@ import { SelectedWork } from "@/components/sections/selected-work";
  *
  * There was a "Three numbers" board between the plate and the work -- the YC
  * ranking, a failure rate and an AUROC, set large, above the projects they
- * came from. It is gone. Pulling three figures out of eight case studies and
+ * came from. It is gone. Pulling three figures out of seven case studies and
  * setting them at display size is the page telling you what to be impressed
  * by before it has told you what the work is; each of those numbers is still
  * on the project it belongs to, next to the sentence that makes it mean
@@ -22,7 +22,7 @@ import { SelectedWork } from "@/components/sections/selected-work";
  * numbered key and no record, both of which belong to /about, where they are
  * what you read after the ten-second scan. Here the chart IS the scan. It also
  * repairs something the three rows above cannot: SelectedWork links three of
- * the eight projects, and the plate’s eight marks are eight links, so the
+ * the seven projects, and the plate’s seven marks are seven links, so the
  * page names and reaches all of them. It is the one section on this page that
  * is not `shell` — it drops the type column and takes the sheet.
  *

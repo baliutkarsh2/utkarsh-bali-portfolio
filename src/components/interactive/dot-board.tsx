@@ -19,7 +19,7 @@ import { onThemeChange } from "@/lib/theme";
  *
  * The portrait is a photograph now (src/components/sections/hero.tsx), the
  * ghost is gone, and with them went the only reason any of that existed. What
- * is left is the one mode the site actually needs: the eight project devices,
+ * is left is the one mode the site actually needs: the seven project devices,
  * the quarterly rule and the sky over West Lafayette, each a small engraved
  * diagram that is drawn once and never moves.
  *
@@ -33,7 +33,6 @@ import { onThemeChange } from "@/lib/theme";
 export type PortraitSource =
   | "device-recurly"
   | "device-checkpoint"
-  | "device-clip-h"
   | "device-crawler"
   | "device-qualgent"
   | "device-qa"
@@ -85,14 +84,12 @@ const plate = (
  * depends on the data and nothing shifts when the field lands.
  */
 const SOURCES: Record<PortraitSource, SourceSpec> = {
-  // The eight project devices. One module, one chunk: eight fields is 31 KB
+  // The seven project devices. One module, one chunk: seven fields is 27 KB
   // of base64, so splitting them would buy eight requests to save nothing.
   "device-recurly": plate(24, 30, () =>
     import("@/content/plate-devices").then((m) => m.deviceRecurly)),
   "device-checkpoint": plate(24, 30, () =>
     import("@/content/plate-devices").then((m) => m.deviceCheckpoint)),
-  "device-clip-h": plate(24, 30, () =>
-    import("@/content/plate-devices").then((m) => m.deviceClipH)),
   "device-crawler": plate(24, 30, () =>
     import("@/content/plate-devices").then((m) => m.deviceCrawler)),
   "device-qualgent": plate(24, 30, () =>
