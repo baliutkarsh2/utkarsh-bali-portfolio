@@ -12,7 +12,7 @@ ONE SOURCE OF TRUTH. This script writes everything the page draws:
     dot's diameter as a grey level, 0 meaning no dot. Opaque on purpose: a
     diameter in the alpha channel comes back from a premultiplied canvas with
     its colour crushed wherever the dot is small, which is every highlight.
-  · src/components/interactive/hero-lattice.ts -- the numbers per band that
+  · src/components/hero-lattice.ts -- the numbers per band that
     place pixel (i, j) of a grid on the page, plus the grid's size so the
     renderer can refuse a grid that does not belong to them. Generated here in
     the same run as the grids, so the two cannot drift apart.
@@ -150,7 +150,7 @@ from scipy.interpolate import PchipInterpolator
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "src", "assets", "portrait", "utkarsh-cutout.png")
 OUT = os.path.join(ROOT, "public", "portrait")
-LATTICE_TS = os.path.join(ROOT, "src", "components", "interactive", "hero-lattice.ts")
+LATTICE_TS = os.path.join(ROOT, "src", "components", "hero-lattice.ts")
 # The cut-out the plate's brow zone was placed on: its size and the sha256 of
 # its RGBA pixels. The zone and its threshold are read off this one photograph;
 # on another crop or exposure they would quietly mislabel the forehead, so the
